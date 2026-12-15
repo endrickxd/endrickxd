@@ -125,8 +125,8 @@ I enjoy designing and building practical software, working with databases, and e
 
 <div align="center">
 
-<a href="https://www.last.fm/user/https://www.last.fm/es/user/XaviXaviXD">
-  <img src="https://lastfm-recently-played.vercel.app/api?user=TU_USUARIO_LASTFM&count=3&width=500&loved=true" alt="Last.fm recently played" />
+<a href="https://www.last.fm/user/XaviXaviXD">
+  <img src="https://lastfm-recently-played.vercel.app/api?user=XaviXaviXD&count=3&width=500&loved=true" alt="Last.fm recently played" />
 </a>
 
 <br/>
