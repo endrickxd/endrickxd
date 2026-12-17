@@ -100,6 +100,50 @@ I enjoy designing and building practical software, working with databases, and e
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4FA3E0,50:8FD3F5,100:5DA130&height=4" width="100%" />
 
+<!-- ==================== TOP REPOS ==================== -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:8FD3F5,50:4FA3E0,100:5DA130&height=70&text=TOP%20REPOSITORIES&fontSize=28&fontColor=FFFFFF&fontAlignY=55" width="100%" alt="Top Repositories" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/endrickxd/GestionOperativa"><img src="assets/repos/gestionoperativa.svg" width="100%" alt="GestionOperativa" /></a>
+<br/>
+<img src="https://img.shields.io/github/stars/endrickxd/GestionOperativa?style=for-the-badge&label=STARS&color=4FA3E0&labelColor=1E4D6B" />
+<img src="https://img.shields.io/github/last-commit/endrickxd/GestionOperativa?style=for-the-badge&label=UPDATED&color=5DA130&labelColor=1E4D6B" />
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/endrickxd/Heychat"><img src="assets/repos/heychat.svg" width="100%" alt="Heychat" /></a>
+<br/>
+<img src="https://img.shields.io/github/stars/endrickxd/Heychat?style=for-the-badge&label=STARS&color=4FA3E0&labelColor=1E4D6B" />
+<img src="https://img.shields.io/github/last-commit/endrickxd/Heychat?style=for-the-badge&label=UPDATED&color=5DA130&labelColor=1E4D6B" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/endrickxd/Colegio-Automatizacion"><img src="assets/repos/colegio-automatizacion.svg" width="100%" alt="Colegio-Automatizacion" /></a>
+<br/>
+<img src="https://img.shields.io/github/stars/endrickxd/Colegio-Automatizacion?style=for-the-badge&label=STARS&color=4FA3E0&labelColor=1E4D6B" />
+<img src="https://img.shields.io/github/last-commit/endrickxd/Colegio-Automatizacion?style=for-the-badge&label=UPDATED&color=5DA130&labelColor=1E4D6B" />
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/endrickxd/JaraguaGym"><img src="assets/repos/jaraguagym.svg" width="100%" alt="JaraguaGym" /></a>
+<br/>
+<img src="https://img.shields.io/github/stars/endrickxd/JaraguaGym?style=for-the-badge&label=STARS&color=4FA3E0&labelColor=1E4D6B" />
+<img src="https://img.shields.io/github/last-commit/endrickxd/JaraguaGym?style=for-the-badge&label=UPDATED&color=5DA130&labelColor=1E4D6B" />
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://github.com/endrickxd?tab=repositories"><img src="https://img.shields.io/badge/SEE%20ALL%20REPOSITORIES-4FA3E0?style=for-the-badge&logo=github&logoColor=white&labelColor=1E4D6B" /></a>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4FA3E0,50:8FD3F5,100:5DA130&height=4" width="100%" />
+
 <!-- ==================== STATS ==================== -->
 ## 📊 GitHub Analytics
 
@@ -110,7 +154,11 @@ I enjoy designing and building practical software, working with databases, and e
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=endrickxd&bg_color=00000000&color=5B8FA8&line=4FA3E0&point=5DA130&area=true&area_color=8FD3F5&hide_border=true" alt="Activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/endrickxd/endrickxd/output/aero-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/endrickxd/endrickxd/output/aero-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/endrickxd/endrickxd/output/aero-snake.svg" width="98%" />
+</picture>
 
 <br/><br/>
 
